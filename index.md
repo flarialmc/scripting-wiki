@@ -27,7 +27,9 @@ Commands go here:
 Legacy UWP builds used `%LOCALAPPDATA%\Packages\Microsoft.MinecraftUWP_8wekyb3d8bbwe\RoamingState\Flarial`. If you still have that folder, Flarial migrates its data into the current client folder on GDK builds.
 
 ## Where do I find community made scripts?
-You can find and download verified scripts from the [Flarial Marketplace](https://marketplace.flarial.xyz). All scripts in the marketplace have been reviewed and verified by the Flarial team to ensure they are safe and free from malicious code.
+Community scripts are published in the [Flarial scripts repository](https://github.com/flarialmc/scripts) on GitHub. Module scripts are in its `module` folder and command scripts are in its `command` folder. Each script is reviewed by the Flarial team before it is added.
 
-You can contribute by uploading your own scripts and get a fancy role in the Discord server.
+To install a script, download its `.lua` file and place it in the matching folder from [Script Locations](#script-locations).
+
+You can contribute by opening a pull request with your own script in that repository, following its README, and get a fancy role in the Discord server.
 If you have further questions or need assistance, you can ask us in our [Discord](https://discord.gg/flarial)
