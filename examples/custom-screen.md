@@ -1,3 +1,11 @@
+---
+search: false
+---
+
+::: warning Legacy Lua documentation
+For Flarial V3, see [Getting started with AngelScript](/v3/getting-started).
+:::
+
 # Example custom screen
 When you press on R it will open simple clickable gui
 

@@ -1,3 +1,11 @@
+---
+search: false
+---
+
+::: warning Legacy Lua documentation
+For Flarial V3, see [Getting started with AngelScript](/v3/getting-started).
+:::
+
 # Settings Usage
 Shows how to use settings in Flarial
 

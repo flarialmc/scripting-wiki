@@ -1,3 +1,11 @@
+---
+search: false
+---
+
+::: warning Legacy Lua documentation
+For Flarial V3, see [Getting started with AngelScript](/v3/getting-started).
+:::
+
 # Prerequisites for Flarial Scripting
 
 While you can create scripts with any text editor, we strongly recommend using Visual Studio Code.
